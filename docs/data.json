@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-21T20:02:22.461Z",
+ "syncedAt": "2026-12-21T22:14:12.039Z",
  "dailyGoal": 2,
  "timezone": "America/Los_Angeles",
  "friends": [
@@ -204,6 +204,163 @@
     "All": 14,
     "Easy": 14,
     "Medium": 0,
+    "Hard": 0
+   },
+   "error": null
+  },
+  "helguera1109": {
+   "solves": [
+    {
+     "id": "2189720203",
+     "title": "Find the Index of the First Occurrence in a String",
+     "titleSlug": "find-the-index-of-the-first-occurrence-in-a-string",
+     "timestamp": 1793841182
+    },
+    {
+     "id": "2189716446",
+     "title": "Binary Search",
+     "titleSlug": "binary-search",
+     "timestamp": 1793840304
+    },
+    {
+     "id": "2164764337",
+     "title": "Valid Palindrome",
+     "titleSlug": "valid-palindrome",
+     "timestamp": 1791331231
+    },
+    {
+     "id": "2164760816",
+     "title": "Valid Anagram",
+     "titleSlug": "valid-anagram",
+     "timestamp": 1791330394
+    },
+    {
+     "id": "2160613538",
+     "title": "Merge Two Sorted Lists",
+     "titleSlug": "merge-two-sorted-lists",
+     "timestamp": 1790986754
+    },
+    {
+     "id": "2160604261",
+     "title": "Valid Parentheses",
+     "titleSlug": "valid-parentheses",
+     "timestamp": 1790984324
+    },
+    {
+     "id": "2158651199",
+     "title": "Longest Common Prefix",
+     "titleSlug": "longest-common-prefix",
+     "timestamp": 1790812981
+    },
+    {
+     "id": "2158639208",
+     "title": "Roman to Integer",
+     "titleSlug": "roman-to-integer",
+     "timestamp": 1790810113
+    },
+    {
+     "id": "2158628757",
+     "title": "Palindrome Number",
+     "titleSlug": "palindrome-number",
+     "timestamp": 1790807642
+    },
+    {
+     "id": "2126190763",
+     "title": "Add Two Numbers",
+     "titleSlug": "add-two-numbers",
+     "timestamp": 1788186147
+    },
+    {
+     "id": "2122423678",
+     "title": "Sort List",
+     "titleSlug": "sort-list",
+     "timestamp": 1787876404
+    },
+    {
+     "id": "2122407860",
+     "title": "Merge Intervals",
+     "titleSlug": "merge-intervals",
+     "timestamp": 1787872790
+    },
+    {
+     "id": "2121534024",
+     "title": "Two Sum",
+     "titleSlug": "two-sum",
+     "timestamp": 1787809366
+    },
+    {
+     "id": "2121514770",
+     "title": "Reverse String",
+     "titleSlug": "reverse-string",
+     "timestamp": 1787808081
+    },
+    {
+     "id": "1965349263",
+     "title": "Contains Duplicate II",
+     "titleSlug": "contains-duplicate-ii",
+     "timestamp": 1775001184
+    },
+    {
+     "id": "1965337992",
+     "title": "Contains Duplicate",
+     "titleSlug": "contains-duplicate",
+     "timestamp": 1774998822
+    },
+    {
+     "id": "1965329674",
+     "title": "Majority Element",
+     "titleSlug": "majority-element",
+     "timestamp": 1774997200
+    },
+    {
+     "id": "1953376472",
+     "title": "Single Number",
+     "titleSlug": "single-number",
+     "timestamp": 1773948321
+    },
+    {
+     "id": "1940247427",
+     "title": "Best Time to Buy and Sell Stock",
+     "titleSlug": "best-time-to-buy-and-sell-stock",
+     "timestamp": 1772830398
+    },
+    {
+     "id": "1939159948",
+     "title": "Pascal's Triangle II",
+     "titleSlug": "pascals-triangle-ii",
+     "timestamp": 1772743660
+    }
+   ],
+   "trackingSince": 1772743660,
+   "calendar": {
+    "1770595200": 8,
+    "1770854400": 2,
+    "1771027200": 1,
+    "1771113600": 1,
+    "1771372800": 6,
+    "1772582400": 1,
+    "1772668800": 3,
+    "1772755200": 1,
+    "1773014400": 4,
+    "1773878400": 2,
+    "1774915200": 7,
+    "1787788800": 5,
+    "1787875200": 2,
+    "1788134400": 1,
+    "1790726400": 2,
+    "1790812800": 1,
+    "1790899200": 8,
+    "1790985600": 1,
+    "1791244800": 3,
+    "1791331200": 1,
+    "1793836800": 4
+   },
+   "lcStreak": 4,
+   "totalActiveDays": 21,
+   "totals": {
+    "All": 28,
+    "Easy": 25,
+    "Medium": 3,
     "Hard": 0
    },
    "error": null
