@@ -1,4 +1,4 @@
-# Did Chat Grind LeetCode Today? 🧠
+# Did Matcha Buddies Grind LeetCode Today? 🧠
 
 A LeetCode accountability tracker for the group chat. Costs $0: GitHub Pages hosts the site, and a scheduled GitHub Action pulls everyone's activity from LeetCode's public API every 30 minutes. There's no backend, no database and no login.
 
