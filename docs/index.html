@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Did Chat Grind LeetCode Today?</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧠</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="hero">
+      <p class="kicker">Did chat grind LeetCode today?</p>
+      <h1 id="answer">…</h1>
+      <p id="subline" class="subline"></p>
+      <p id="synced" class="muted small"></p>
+    </header>
+
+    <section>
+      <h2>Today <span id="today-meta" class="muted small"></span></h2>
+      <div id="today" class="today-grid"></div>
+    </section>
+
+    <section>
+      <h2>Leaderboard</h2>
+      <div class="table-wrap">
+        <table id="board">
+          <thead>
+            <tr>
+              <th>#</th><th>Grinder</th><th title="Consecutive days hitting the goal">🔥 Streak</th>
+              <th>Best</th><th>This week</th><th>Easy</th><th>Med</th><th>Hard</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="muted small">Streaks count days that hit the daily goal. Today only breaks a streak once it's over.</p>
+    </section>
+
+    <section>
+      <h2>Heatmaps <span class="muted small">last 6 months</span></h2>
+      <div class="legend small muted">
+        <span><i class="cell t1"></i> some solves</span>
+        <span><i class="cell t2"></i> goal hit</span>
+        <span><i class="cell t4"></i> went off</span>
+        <span><i class="cell c2"></i> all submissions (from before we started tracking)</span>
+      </div>
+      <div id="heatmaps"></div>
+    </section>
+
+    <footer class="muted small">
+      Data from LeetCode's public profile API, synced by a GitHub Action every ~30 min. Built for the group chat.
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

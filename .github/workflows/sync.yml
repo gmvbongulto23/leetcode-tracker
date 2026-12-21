@@ -1,0 +1,46 @@
+name: Sync LeetCode data
+
+on:
+  schedule:
+    - cron: "*/30 * * * *" # GitHub may delay scheduled runs by a few minutes
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-data
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch LeetCode activity
+        run: node scripts/fetch.mjs
+
+      # Commit through GitHub's contents API instead of git push: GitHub signs
+      # these commits itself, so they show as Verified (github-actions[bot]).
+      - name: Commit data.json if it changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- docs/data.json; then
+            echo "No changes."
+            exit 0
+          fi
+          base64 -w0 docs/data.json > "$RUNNER_TEMP/content.b64"
+          jq -n \
+            --arg message "sync: update LeetCode data" \
+            --arg branch "$GITHUB_REF_NAME" \
+            --arg sha "$(git rev-parse HEAD:docs/data.json)" \
+            --rawfile content "$RUNNER_TEMP/content.b64" \
+            '{message: $message, branch: $branch, sha: $sha, content: $content}' > "$RUNNER_TEMP/body.json"
+          gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/docs/data.json" \
+            --input "$RUNNER_TEMP/body.json" --jq '.commit.html_url'

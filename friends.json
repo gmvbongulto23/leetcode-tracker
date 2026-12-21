@@ -1,0 +1,9 @@
+{
+  "dailyGoal": 2,
+  "timezone": "America/Los_Angeles",
+  "friends": [
+    { "name": "Guia", "leetcode": "guiaimnida" },
+    { "name": "Jennifer", "leetcode": "helguera1109" },
+    { "name": "Aneesh", "leetcode": "aneesh_pradhan" }
+  ]
+}
