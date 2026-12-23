@@ -1,5 +1,5 @@
 {
- "syncedAt": "2026-12-23T16:56:53.556Z",
+ "syncedAt": "2026-12-23T21:46:34.239Z",
  "dailyGoal": 2,
  "timezone": "America/Los_Angeles",
  "friends": [
@@ -218,6 +218,18 @@
   "helguera1109": {
    "solves": [
     {
+     "id": "2223565515",
+     "title": "Concatenation of Array",
+     "titleSlug": "concatenation-of-array",
+     "timestamp": 1798055157
+    },
+    {
+     "id": "2223551100",
+     "title": "Root Equals Sum of Children",
+     "titleSlug": "root-equals-sum-of-children",
+     "timestamp": 1798052933
+    },
+    {
      "id": "2222967102",
      "title": "Convert the Temperature",
      "titleSlug": "convert-the-temperature",
@@ -373,13 +385,13 @@
     "1791244800": 3,
     "1791331200": 1,
     "1793836800": 4,
-    "1797984000": 2
+    "1797984000": 4
    },
    "lcStreak": 4,
    "totalActiveDays": 22,
    "totals": {
-    "All": 30,
-    "Easy": 27,
+    "All": 32,
+    "Easy": 29,
     "Medium": 3,
     "Hard": 0
    },
